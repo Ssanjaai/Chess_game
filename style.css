@@ -1,0 +1,57 @@
+#chess div img {
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+    
+}
+#chess{
+    display: grid;
+    grid-template-columns: repeat(8, 75px);
+    width: fit-content;
+    margin-top: 20px;
+    margin-left: 30%;
+    border-color: brown;
+    border-width: 2px;
+    border-style: solid;
+}
+.black{
+    background-color: rgb(255, 0, 0);
+    height: 75px;
+    width: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+.white{
+    background-color: white;
+    height: 75px;
+    width: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.selected{
+    outline: 3px solid ;
+    outline-offset: -3px;
+    border-radius: 5px;
+    
+}
+.valid-move {
+  position: relative;
+}
+
+.valid-move::after {
+  content: "";
+  width: 15px;           /* size of the dot */
+  height: 15px;
+  background-color: rgba(15, 15, 15, 0.7); /* green dot */
+  border-radius: 50%;    /* circle */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;  /* so it doesn't block clicks */
+}
